@@ -10,11 +10,10 @@ Zero-code auto-instrumentation for LLM applications. Add Pisama failure detectio
 
 Requires Python 3.10 or newer. Python 3.10 through 3.13 are tested.
 
-As of 0.3.0, `pisama-auto` is a compatibility shim over `pisama.auto` (part
-of the `pisama` package): the implementation lives there now, this
-distribution just forwards every import path to it, unchanged. See
-[CHANGELOG.md](CHANGELOG.md) for details. Nothing below changes for existing
-code.
+> **Retired.** This package gets no new versions. It only forwarded to
+> `pisama.auto`, which is where fixes go. Install `pip install "pisama[auto]"`
+> and change `import pisama_auto` to `import pisama.auto as pisama_auto`.
+> Versions already installed keep working. See [CHANGELOG.md](CHANGELOG.md).
 
 ## Quick Start
 
