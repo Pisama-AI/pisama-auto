@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.3.3 (unreleased)
+## 0.3.3
 
 - Last version. The package is retired: use `pisama.auto` from
   `pip install "pisama[auto]"`.
