@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "pisama-auto"
-version = "0.3.2"
+version = "0.3.3"
 description = "Zero-code auto-instrumentation for LLM applications with Pisama failure detection (compatibility shim over pisama.auto)"
 readme = "README.md"
 license = "MIT"
@@ -17,7 +17,7 @@ keywords = [
     "opentelemetry", "observability", "llm"
 ]
 classifiers = [
-    "Development Status :: 3 - Alpha",
+    "Development Status :: 7 - Inactive",
     "Intended Audience :: Developers",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.10",

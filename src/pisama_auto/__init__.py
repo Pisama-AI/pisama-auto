@@ -8,10 +8,10 @@ tracer setup, the anthropic/openai monkeypatches -- now lives in
 equivalent ``pisama.auto`` module so every import path this package has ever
 publicly supported (``import pisama_auto``, ``from pisama_auto import
 _tracer``, ``from pisama_auto.patches.anthropic_patch import
-_traced_stream``, ...) keeps working unchanged, forever.
+_traced_stream``, ...) keeps working unchanged.
 
-New code should prefer ``import pisama.auto`` directly. Both spellings are
-fully supported and share the same underlying state -- this shim's
+This package is retired and gets no new versions: use ``import pisama.auto``
+directly. Both spellings share the same underlying state -- this shim's
 ``_tracer`` and ``patches`` submodules are literal aliases for the
 corresponding ``pisama.auto`` submodules (see the module docstrings there),
 not independent copies -- so mixing ``pisama_auto`` and ``pisama.auto``

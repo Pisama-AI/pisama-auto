@@ -1,6 +1,12 @@
 # Changelog
 
-## Unreleased
+## 0.3.3 (unreleased)
+
+- Last version. The package is retired: use `pisama.auto` from
+  `pip install "pisama[auto]"`.
+- Importing `pisama_auto.patches.anthropic_patch` or `.openai_patch` directly
+  works again with current `pisama` versions. They named private helpers that
+  `pisama` no longer has.
 
 ## 0.3.2
 
